@@ -1,2 +1,2 @@
 # blaqwaiter
-outputting pi at the speed of light 😝
+Blaqwaiter - безделушка, которая макимсально быстро выводит число пи
